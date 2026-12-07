@@ -20,15 +20,6 @@ body {
   background: var(--bg);
 }
 
-.site-header {
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  background: rgba(65, 209, 34, 0.15);
-  backdrop-filter: blur(6px);
-  border-bottom: 1px solid var(--border);
-}
-
 .nav-container,
 .page-content,
 .site-footer {

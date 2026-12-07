@@ -1,5 +1,5 @@
 ---
-title: "Communicating Findings"
+title: "Carleton Tea"
 ---
 
 # {{ site.title }}
@@ -10,7 +10,7 @@ title: "Communicating Findings"
 
 ## 1. Research Question
 
-State your question of interest clearly here. Why does it matter, and what scope did you set?
+The Carleton University campus has 8 current locations that offer tea as a product of theirs. I set out to figure out exacltyu what these teas are, where they are from, and how they are prepared.
 
 </section>
 

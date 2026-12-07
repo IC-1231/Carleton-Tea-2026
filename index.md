@@ -21,7 +21,7 @@ The Carleton University campus has 8 current locations that offer tea as a produ
 To collect all of this data, the only clear Data Collection Tool was [kobotoolbox.org](https://www.kobotoolbox.org/)
 Prior to collecting my data however, I had used the [Carleton Dining Services](https://dining.carleton.ca/locations/) website to search through menus. Then, when arriving at the location, I used a simple table to document Product Name, Tea Category, and Production Location.
 
-<img width="3085" height="1368" alt="image" src="https://github.com/user-attachments/assets/badf85fa-4cdd-4954-8345-1a2b073b11fc" />
+<img width="450" height="200" alt="image" src="https://github.com/user-attachments/assets/badf85fa-4cdd-4954-8345-1a2b073b11fc" />
 
 * **Source / target:** ...
 * **Tool built:** ...

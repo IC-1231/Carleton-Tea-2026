@@ -18,7 +18,8 @@ The Carleton University campus has 8 current locations that offer tea as a produ
 
 ## 2. Data Collection Strategy & Tool
 
-Explain how you designed and built your collection strategy/tool (stored in [`tools/`]({{ site.github.repository_url }}/tree/{{ site.github.source.branch | default: 'main' }}/tools)).
+To collect all of this data, the only clear Data Collection Tool was [kobotoolbox.org](https://www.kobotoolbox.org/)
+Prior to collecting my data however, I had used the [Carleton Dining Services](https://dining.carleton.ca/locations/) website to search through menus. Then, when arriving at the location, I used a simple table to document Product Name, Tea Category, and Production Location.
 
 * **Source / target:** ...
 * **Tool built:** ...
